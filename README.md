@@ -27,10 +27,10 @@ To check, you can use commands listed below. If you'll get a "Command not found"
 
 After that you should see an empty window titled as "Arkanoid" - that means that you've installed everything correctly.
 
-What I Added
 I extended the bonus system with three new power-ups:
 
-Shrink — reduces the paddle size.
-Speed Up — increases the ball speed.
-Speed Down — decreases the ball speed.
+* **Shrink** — reduces the paddle size.
+* **Speed Up** — increases the ball speed.
+* **Speed Down** — decreases the ball speed.
+
 The new bonuses spawn together with the existing power-ups and have their own colors and letters. I also added speed limits and a minimum paddle size to keep the gameplay balanced.
