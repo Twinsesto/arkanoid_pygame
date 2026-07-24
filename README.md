@@ -27,6 +27,7 @@ To check, you can use commands listed below. If you'll get a "Command not found"
 
 After that you should see an empty window titled as "Arkanoid" - that means that you've installed everything correctly.
 
+### What I Added
 I extended the bonus system with three new power-ups:
 
 * **Shrink** — reduces the paddle size.
